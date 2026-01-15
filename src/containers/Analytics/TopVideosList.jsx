@@ -9,34 +9,37 @@ import {
   TableBody,
   Paper,
 } from "@mui/material";
+import ThumbVd1 from "../../assets/Photo 1.avif";
+import ThumbVd2 from "../../assets/photo-2.avif";
+import ThumbVd3 from "../../assets/photo-5.avif";
 
 const rows = [
   {
-    thumbnail: "src/assets/Photo 1.avif",
+    thumbnail: ThumbVd1,
     name: "How to Become a Frontend Developer in 2024",
     averageViewDuration: "2.25 (41.0%)",
     views: "32,500",
   },
   {
-    thumbnail: "src/assets/Photo 1.avif",
+    thumbnail: ThumbVd2,
     name: "React JS Tutorial for Beginners",
     averageViewDuration: "9.45 (30.5%)",
     views: "11,340",
   },
   {
-    thumbnail: "src/assets/Photo 1.avif",
+    thumbnail: ThumbVd3,
     name: "Learn JavaScript in 1 Hour",
     averageViewDuration: "3.10 (25.5%)",
     views: "8,750",
   },
   {
-    thumbnail: "src/assets/Photo 1.avif",
+    thumbnail: ThumbVd1,
     name: "CSS Flexbox Crash Course",
     averageViewDuration: "8.10 (15.5%)",
     views: "6,945",
   },
   {
-    thumbnail: "src/assets/Photo 1.avif",
+    thumbnail: ThumbVd2,
     name: "React Js Crash Course for Beginners",
     averageViewDuration: "5.20 (14.2%)",
     views: "3,400",

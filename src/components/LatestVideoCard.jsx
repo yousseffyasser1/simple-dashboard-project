@@ -1,4 +1,5 @@
 import { Card, CardContent, Typography, Box } from "@mui/material";
+import Thumbnail from "../assets/thumbnail.jpg";
 
 function LatestVideoCard(props) {
   return (
@@ -9,7 +10,7 @@ function LatestVideoCard(props) {
           <Box
             sx={styles.latestVideoThumbnail}
             component="img"
-            src="src/assets/thumbnail.jpg"
+            src={Thumbnail}
           />
           <Typography sx={styles.latestVideoTitle}>
             React.JS Tutorial

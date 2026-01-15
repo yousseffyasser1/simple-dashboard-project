@@ -5,6 +5,9 @@ import { DataGrid } from "@mui/x-data-grid";
 import VisibilityOutlinedIcon from "@mui/icons-material/VisibilityOutlined";
 import AttachMoneyOutlinedIcon from "@mui/icons-material/AttachMoneyOutlined";
 import { useTheme, useMediaQuery } from "@mui/material";
+import ThumbVd1 from "../../assets/Photo 1.avif";
+import ThumbVd2 from "../../assets/photo-2.avif";
+import ThumbVd3 from "../../assets/photo-5.avif";
 
 const columns = [
   {
@@ -77,7 +80,7 @@ const columns = [
 const videos = [
   {
     id: 1,
-    thumbnail: "/src/assets/Photo 1.avif",
+    thumbnail: ThumbVd1,
     visibility: "Public",
     monetization: "Enabled",
     views: 1200,
@@ -85,7 +88,7 @@ const videos = [
   },
   {
     id: 2,
-    thumbnail: "/src/assets/photo-2.avif",
+    thumbnail: ThumbVd2,
     visibility: "Private",
     monetization: "Disabled",
     views: 800,
@@ -93,7 +96,7 @@ const videos = [
   },
   {
     id: 3,
-    thumbnail: "/src/assets/photo-5.avif",
+    thumbnail: ThumbVd3,
     visibility: "Private",
     monetization: "Disabled",
     views: 550,
@@ -105,7 +108,7 @@ const videos = [
 const lives = [
   {
     id: 1,
-    thumbnail: "/src/assets/Photo 1.avif",
+    thumbnail: ThumbVd1,
     visibility: "Public",
     monetization: "Enabled",
     views: 500,
@@ -113,7 +116,7 @@ const lives = [
   },
   {
     id: 2,
-    thumbnail: "/src/assets/photo-2.avif",
+    thumbnail: ThumbVd2,
     visibility: "Unlisted",
     monetization: "Disabled",
     views: 300,
@@ -123,7 +126,7 @@ const lives = [
 const posts = [
   {
     id: 1,
-    thumbnail: "/src/assets/Photo 1.avif",
+    thumbnail: ThumbVd1,
     visibility: "Public",
     monetization: "Enabled",
     views: 1500,
@@ -131,7 +134,7 @@ const posts = [
   },
   {
     id: 2,
-    thumbnail: "/src/assets/photo-2.avif",
+    thumbnail: ThumbVd2,
     visibility: "Private",
     monetization: "Disabled",
     views: 600,
@@ -141,7 +144,7 @@ const posts = [
 const playlists = [
   {
     id: 1,
-    thumbnail: "/src/assets/Photo 1.avif",
+    thumbnail: ThumbVd1,
     visibility: "Public",
     monetization: "Enabled",
     views: 2000,
@@ -149,7 +152,7 @@ const playlists = [
   },
   {
     id: 2,
-    thumbnail: "/src/assets/photo-2.avif",
+    thumbnail: ThumbVd2,
     visibility: "Unlisted",
     monetization: "Disabled",
     views: 900,
@@ -157,7 +160,7 @@ const playlists = [
   },
   {
     id: 3,
-    thumbnail: "/src/assets/photo-2.avif",
+    thumbnail: ThumbVd3,
     visibility: "Unlisted",
     monetization: "Disabled",
     views: 900,

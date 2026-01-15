@@ -8,6 +8,16 @@ import {
 } from "@mui/material";
 import LatestVideoCard from "../../components/LatestVideoCard";
 import ColorText from "../../components/ColorText";
+import PersonalPhoto from "../../assets/Personal Photo.jpg";
+import PersonalPhoto2 from "../../assets/Personal Photo 3.jpg";
+import ThumbnailVideo from "../../assets/video-thumbnail-2.png";
+import PersonalPhoto3 from "../../assets/Personal Photo 4.jpg";
+import PersonalPhoto4 from "../../assets/Personal Photo 1.jpg";
+import ThumbnailVideo2 from "../../assets/video-thumbnail-4.png";
+import ThumbnailVideo3 from "../../assets/video-thumbnail-1.avif";
+import IdeaImage from "../../assets/idea-image.webp";
+import AiThumb from "../../assets/AI Thumb Photo.avif";
+
 
 function Dashboard() {
   return (
@@ -24,7 +34,7 @@ function Dashboard() {
               <Avatar
                 sx={styles.avatar}
                 alt="Channel Name"
-                src="src/assets/Personal Photo.jpg"
+                src={PersonalPhoto}
               />
               <Typography sx={styles.postMeta}>React With Youssef</Typography>
               <Typography sx={styles.postMeta}>May 22, 2024</Typography>
@@ -111,7 +121,7 @@ function Dashboard() {
             <Box sx={styles.commentRow}>
               <Avatar
                 sx={styles.avatar}
-                src="src/assets/Personal Photo 3.jpg"
+                src={PersonalPhoto2}
               />
               <Box>
                 <Box sx={styles.commentDetailsSection}>
@@ -128,14 +138,14 @@ function Dashboard() {
               <Box
                 component={"img"}
                 sx={styles.videoThumbnail}
-                src="src/assets/video-thumbnail-2.png"
+                src={ThumbnailVideo}
               />
             </Box>
             <Divider sx={styles.divider} />
             <Box sx={styles.commentRow}>
               <Avatar
                 sx={styles.avatar}
-                src="src/assets/Personal Photo 4.jpg"
+                src={PersonalPhoto3}
               />
               <Box>
                 <Box sx={styles.commentDetailsSection}>
@@ -152,14 +162,14 @@ function Dashboard() {
               <Box
                 component={"img"}
                 sx={styles.videoThumbnail}
-                src="src/assets/video-thumbnail-4.png"
+                src={ThumbnailVideo2}
               />
             </Box>
             <Divider sx={styles.divider} />
             <Box sx={styles.commentRow}>
               <Avatar
                 sx={styles.avatar}
-                src="src/assets/Personal Photo 1.jpg"
+                src={PersonalPhoto4}
               />
               <Box>
                 <Box sx={styles.commentDetailsSection}>
@@ -175,7 +185,7 @@ function Dashboard() {
               <Box
                 component={"img"}
                 sx={styles.videoThumbnail}
-                src="src/assets/video-thumbnail-1.avif"
+                src={ThumbnailVideo3}
               />
             </Box>
             <Typography sx={styles.cardAction} variant="link">
@@ -201,7 +211,7 @@ function Dashboard() {
             <Box
               component={"img"}
               sx={styles.ideaImage}
-              src="src/assets/idea-image.webp"
+              src={IdeaImage}
             />
           </CardContent>
         </Card>
@@ -212,7 +222,7 @@ function Dashboard() {
               <Box
                 component={"img"}
                 sx={styles.insiderImage}
-                src="src/assets/AI Thumb Photo.avif"
+                src={AiThumb}
               />
               <Typography sx={styles.ideasQuestions}>
                 Ready To Boost Your Skills using AI ttols ?

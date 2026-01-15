@@ -6,6 +6,7 @@ import Badge from "@mui/material/Badge";
 import SettingsIcon from '@mui/icons-material/Settings';
 import LogoutIcon from '@mui/icons-material/Logout';
 import { useProSidebar } from "react-pro-sidebar";
+import YousefLogo from '../assets/باك ابيض.jpg';
 
 function AppHeader() {
   const {collapseSidebar, toggleSidebar, broken} = useProSidebar();
@@ -19,7 +20,7 @@ function AppHeader() {
         {/* Logo */}
         <Box
           component="img"
-          src="src/assets/Yousef's Logo.png"
+          src={YousefLogo}
           alt="Logo"
           sx={styles.appLogo}
         />
@@ -50,7 +51,7 @@ const styles = {
     bgcolor: "neutral.main",
   },
   appLogo: {
-    borderRadius: 2,
+    borderRadius: 10,
     width: 80,
     height: 50,
     ml: 2,

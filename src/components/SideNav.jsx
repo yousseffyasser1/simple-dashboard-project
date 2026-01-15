@@ -7,6 +7,7 @@ import AnalyticsIcon from "@mui/icons-material/Analytics";
 import { useProSidebar } from "react-pro-sidebar";
 import { Link } from "react-router-dom";
 import { useLocation } from "react-router-dom";
+import PersonalPhoto from '../assets/Personal Photo 2.jpg';
 
 function SideNave() {
   const { collapsed } = useProSidebar();
@@ -27,7 +28,7 @@ function SideNave() {
         <Avatar
           sx={styles.avatar}
           alt="Channel Name"
-          src="src/assets/Personal Photo 2.jpg"
+          src={PersonalPhoto}
         />
         {!collapsed ? (
           <Typography variant="body2" sx={styles.yourChannel}>
